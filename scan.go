@@ -138,6 +138,4 @@ func dumpStringFileTOSlice(repos []string, filepath string) {
 	os.WriteFile(filepath, []byte(content), 0755)
 }
 
-func stats(email string) {
-	print("stats")
-}
+
